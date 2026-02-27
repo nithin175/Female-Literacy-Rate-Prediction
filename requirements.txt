@@ -1,0 +1,24 @@
+# ============================================================
+# 📚 Female Literacy Rate Prediction — Requirements
+# ============================================================
+# Install all dependencies with:
+#   pip install -r requirements.txt
+#
+# Note: If running on Google Colab, all packages below
+# are pre-installed — no installation needed.
+# ============================================================
+
+# Core Data & Math
+numpy>=1.23.0
+pandas>=1.5.0
+
+# Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Machine Learning
+scikit-learn>=1.2.0
+
+# Notebook Support (optional, for local Jupyter use)
+notebook>=6.5.0
+ipykernel>=6.0.0
